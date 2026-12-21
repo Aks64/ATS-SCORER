@@ -16,7 +16,10 @@ APP_TITLE='ATS RESUME ANALYZER API'
 APP_VERSION='1.0.0'
 APP_DESCRIPTION='analyse resumes against job description using nlp + ml'
 
-ALLOWED_ORIGINS = ["https://ats-scorer-yzxxvywxfi6djytzj6puvb.streamlit.app/"]  
+ALLOWED_ORIGINS = [
+    "http://localhost:8501",
+    "https://ats-scorer-yzxxvywxfi6djytzj6puvb.streamlit.app",
+]
 
 #file 
 MAX_FILE_SIZE_MB=5
