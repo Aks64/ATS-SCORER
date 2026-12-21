@@ -7,10 +7,12 @@ python-multipart>=0.0.9
 python-dotenv>=1.0.0
 
 # — Backend: NLP / ML —
+
 --extra-index-url https://download.pytorch.org/whl/cpu
 torch==2.7.1+cpu
-torchvision==0.22.1+cpu
+torchvision==0.24.1+cpu
 spacy>=3.7.4,<4.0
+
 https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.7.1/en_core_web_sm-3.7.1-py3-none-any.whl
 https://github.com/explosion/spacy-models/releases/download/en_core_web_md-3.7.1/en_core_web_md-3.7.1-py3-none-any.whl
 sentence-transformers>=2.5
