@@ -1,0 +1,29 @@
+# Environment variables and API keys (Groq, Supabase, redirect URLs)
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+
+# Streamlit secrets (matches both secrets.toml and secret.toml)
+.streamlit/secrets.toml
+**/.streamlit/secrets.toml
+secrets.toml
+secret.toml
+
+# Python virtual environment and cache
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Logs and generated temporary files
+*.log
+backend/logs/
+
+
+
+backend/models/finetuned-bert/
+models/finetuned-bert/
+*.safetensors
